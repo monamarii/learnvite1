@@ -1,5 +1,3 @@
-@use 'sass:color';
-$bgcolor: #71771E;
-body {
-    background: color.scale($bgcolor, $lightness: 30%);
-}
+@use "bulma/sass" with (
+    $primary: #71771E
+);
