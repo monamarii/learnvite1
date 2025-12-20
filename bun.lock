@@ -10,6 +10,7 @@
         "bulma": "^1.0.4",
         "nunjucks": "^3.2.4",
         "sass-embedded": "^1.97.0",
+        "surge":"^0.24.6",
         "vite": "^7.3.0",
         "vituum": "^1.2.0",
       },
